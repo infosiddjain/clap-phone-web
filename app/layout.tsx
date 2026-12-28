@@ -9,6 +9,7 @@ import "./globals.css";
 const figtree = Figtree({ subsets: ["latin"], display: "swap" });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(site.url),
   title: {
     template: `%s | ${site.appName}`,
     default: site.appName,
@@ -42,6 +43,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             ))}
           </ul>
           <p>
+            <Link href="/about">About</Link>
+            <Link href="/contact">Contact</Link>
             <Link href="/privacy-policy">Privacy policy</Link>
             <a href={`mailto:${site.email}`}>{site.email}</a>
           </p>

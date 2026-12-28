@@ -1,4 +1,5 @@
 export const site = {
+  url: "https://clap-phone-web.vercel.app",
   appName: "Clap to Find Phone",
   email: "siddharthgauri.apps@outlook.com",
   developer: "Siddharth Gauri",

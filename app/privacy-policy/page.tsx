@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -108,7 +109,7 @@ export default function PrivacyPolicyPage() {
 
       <h2>Links to other sites</h2>
       <p>
-        The app has links to the developer&apos;s website, social profiles, Google Play and email. It asks you before opening one. The link opens in your browser or another app, and that service&apos;s own privacy policy applies there. The app sends no data with the link, apart from the app version in the subject of a feedback email.
+        The app has links to our website, the developer&apos;s website, social profiles, Google Play and email. It asks you before opening one. The link opens in your browser or another app, and that service&apos;s own privacy policy applies there. The app sends no data with the link, apart from the app version in the subject of a feedback email.
       </p>
 
       <h2>Google Play ratings</h2>
@@ -125,10 +126,18 @@ export default function PrivacyPolicyPage() {
         security.
       </p>
 
-      <h2>If you email us</h2>
+      <h2>If you contact us</h2>
       <p>
-        We see your email address and what you write, and use them only to reply
-        to you.
+        If you email us, we see your email address and what you write. If you use
+        the <Link href="/contact">contact form</Link> on this website, we receive
+        the name, email address and message you enter, and your phone model if you
+        add it. The form is delivered to us by HubForm, a form service, which
+        stores the message in our inbox there.
+      </p>
+      <p>
+        We use these details only to answer you and fix the problem you report. We
+        do not sell them or use them for ads. To have your message deleted, write
+        to us from the same email address.
       </p>
 
       <h2>Children</h2>

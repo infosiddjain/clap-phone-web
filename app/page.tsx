@@ -64,10 +64,6 @@ const questions = [
 ];
 
 export default function HomePage() {
-  const mailto = `mailto:${site.email}?subject=${encodeURIComponent(
-    `${site.appName} support`,
-  )}`;
-
   return (
     <>
       <section className="hero">
@@ -80,7 +76,10 @@ export default function HomePage() {
           <a className="button" href={site.playStoreUrl}>
             Get it on Google Play
           </a>
-          <p className="small">Free for Android. No ads, no account.</p>
+          <p className="small">
+            Free for Android. No ads, no account.{" "}
+            <Link href="/about">Why it matters</Link>
+          </p>
         </div>
         <div className="waves" aria-hidden="true">
           <span />
@@ -120,14 +119,13 @@ export default function HomePage() {
       <section className="contact" aria-labelledby="contact">
         <h2 id="contact">Still stuck? Write to us</h2>
         <p>
-          Tell us your phone model and Android version. We usually reply within 2
-          business days. For privacy questions, see the{" "}
-          <Link href="/privacy-policy">privacy policy</Link>.
+          Tell us what happens and which phone you have. We usually reply within
+          2 business days.
         </p>
-        <a className="button" href={mailto}>
+        <Link className="button" href="/contact">
           <Mail size={20} aria-hidden="true" />
-          {site.email}
-        </a>
+          Contact us
+        </Link>
       </section>
     </>
   );
