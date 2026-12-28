@@ -5,8 +5,8 @@ import { usePathname } from "next/navigation";
 import { site } from "@/lib/site";
 
 const links = [
-  { href: "/", label: "Contact" },
-  { href: "/privacy-policy", label: "Privacy Policy" },
+  { href: "/", label: "Home" },
+  { href: "/privacy-policy", label: "Privacy" },
 ];
 
 export default function SiteHeader() {
@@ -18,7 +18,7 @@ export default function SiteHeader() {
         <img src="/logo.svg" alt="" width={36} height={36} />
         {site.appName}
       </Link>
-      <nav className="nav-links">
+      <nav className="nav-links" aria-label="Main">
         {links.map((l) => (
           <Link
             key={l.href}
