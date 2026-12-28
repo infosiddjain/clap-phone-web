@@ -9,6 +9,7 @@
   --icon: #4f46e5;
   --tint: #e6e8ff;
   --field: #7c889b;
+  --placeholder: #64748b;
   --error: #b91c1c;
 }
 @media (prefers-color-scheme: dark) {
@@ -22,6 +23,7 @@
     --icon: #facc15;
     --tint: #262b5c;
     --field: #74839b;
+    --placeholder: #94a3b8;
     --error: #fca5a5;
   }
 }
@@ -175,7 +177,7 @@ details p { margin: 0 0 18px; color: var(--muted); max-width: 640px; }
   border-radius: 12px;
 }
 .form textarea { resize: vertical; }
-.form ::placeholder { color: var(--muted); opacity: 1; }
+.form ::placeholder { color: var(--placeholder); opacity: 1; }
 .form [aria-invalid] { border-color: var(--error); }
 .form .error { color: var(--error); font-weight: 500; margin: 6px 0 0; overflow-wrap: anywhere; }
 .form .button { justify-self: start; border: 0; font: inherit; font-weight: 600; cursor: pointer; }

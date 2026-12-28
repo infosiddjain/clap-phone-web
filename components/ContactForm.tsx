@@ -47,7 +47,13 @@ export default function ContactForm() {
     <form className="form" action={action} ref={form}>
       <div>
         <label htmlFor="name">Name</label>
-        <input {...field("name")} autoComplete="name" maxLength={80} required />
+        <input
+          {...field("name")}
+          placeholder="Your name"
+          autoComplete="name"
+          maxLength={80}
+          required
+        />
         {error("name")}
       </div>
       <div>
@@ -55,6 +61,7 @@ export default function ContactForm() {
         <input
           {...field("email")}
           type="email"
+          placeholder="name@example.com"
           autoComplete="email"
           maxLength={200}
           required
@@ -65,7 +72,7 @@ export default function ContactForm() {
         <label htmlFor="device">Phone model and Android version (optional)</label>
         <input
           {...field("device")}
-          placeholder="Redmi Note 13, Android 14"
+          placeholder="e.g. Redmi Note 13, Android 14"
           autoComplete="off"
           maxLength={120}
         />
@@ -73,7 +80,13 @@ export default function ContactForm() {
       </div>
       <div>
         <label htmlFor="message">Message</label>
-        <textarea {...field("message")} rows={6} maxLength={4000} required />
+        <textarea
+          {...field("message")}
+          placeholder="What happened, or what would you like to see in the app?"
+          rows={6}
+          maxLength={4000}
+          required
+        />
         {error("message")}
       </div>
       <div className="trap" aria-hidden="true">
